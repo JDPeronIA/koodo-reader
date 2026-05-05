@@ -20,7 +20,7 @@
   "dependencies": {
     "@aws-sdk/client-s3": "^3.485.0",
     "adm-zip": "^0.5.2",
-    "axios": "^0.19.2",
+    "axios": "^0.31.1",
     "basic-ftp": "^5.0.5",
     "better-sqlite3": "^11.6.0",
     "buffer": "^6.0.3",
